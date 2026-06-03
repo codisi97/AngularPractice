@@ -1,0 +1,18 @@
+
+<main class="flex flex-col min h screen">
+  <span class="bg-gray-300 text-center p-5">  
+    {{numeros}}
+  </span>
+  <span class="bg-yellow-300 flex items-center justify-center p-5">
+    {{suma(0)}}
+  </span>
+</main>
+
+<div class="grid grid-cols-1 bg-gray-400 border border-amber-200 rounded-md">
+  @for(){
+    <h1>
+      {{$index}}.
+    </h1>
+  }
+
+</div>

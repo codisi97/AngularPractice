@@ -8,7 +8,4 @@ import { Component } from '@angular/core';
 })
 export class LandingPage {
 
-  title : string = 'Bienvenido a su cajero automatico';
-  nombre : string = '';
-  id : number = 0;
 }
